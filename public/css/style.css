@@ -1,0 +1,8 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f3f5f9; color: #222; }
+.contenedor { min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 24px; }
+.tarjeta { width: 100%; max-width: 480px; background: #ffffff; border-radius: 16px; padding: 40px; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12); text-align: center; }
+h1 { margin-bottom: 14px; font-size: 28px; color: #1e293b; }
+p { color: #64748b; margin-bottom: 30px; font-size: 15px; }
+.btn-logout { margin-top: 20px; padding: 10px 20px; background-color: #ef4444; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.btn-logout:hover { background-color: #dc2626; }

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de Sesión Seguro - OAuth</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f5f9;
+            color: #222;
+        }
+        .contenedor {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+        .tarjeta {
+            width: 100%;
+            max-width: 520px;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+        h1 { margin-bottom: 14px; font-size: 28px; color: #1e293b; }
+        p { color: #64748b; margin-bottom: 24px; font-size: 15px; }
+        .btn-oauth {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .btn-oauth:hover { background: #1d4ed8; }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="tarjeta">
+            <h1>Bienvenido al Sistema</h1>
+            <p>Para acceder a la aplicación distribuida, por favor autentícate de forma segura.</p>
+            
+            <a href="/login/oauth2/code/google" class="btn-oauth">
+                Iniciar Sesión con Google
+            </a>
+        </div>
+    </div>
+</body>
+</html>
